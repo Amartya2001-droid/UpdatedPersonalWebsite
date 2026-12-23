@@ -15,28 +15,30 @@
         value="b1cf2dd2-6c39-49ff-9ebc-a364fd9d1120"
       />
       <input
-        name="name"
+        name="name" maxlength="100" autocomplete="name"
         type="text"
         id="name"
         placeholder="Your Name"
         required
       />
-      <input name="email" id="email" placeholder="Your Email" required />
+      <input type="email" name="email" id="email" maxlength="254" autocomplete="email" placeholder="Your Email" required />
       <input
-        name="number"
-        type="text"
+        name="number" maxlength="32" autocomplete="tel"
+        type="tel"
         id="number"
         placeholder="Phone number"
         required
       />
       <textarea
-        id="message"
+        name="message" id="message" required maxlength="2000"
         placeholder="How can we help you"
         rows="4"
       ></textarea>
-      <button id="submit">Send</button>
+      <div class="h-captcha" data-captcha="true"></div>
+      <button id="submit" type="submit">Send</button>
     </form>
 
-    <script src="sendMssg.js"></script>
+
+    <script src="https://web3forms.com/client/script.js" async defer></script>
   </body>
 </html>
