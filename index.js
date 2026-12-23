@@ -1,5 +1,5 @@
 import * as THREE from "https://cdn.skypack.dev/three@0.148.0";
-import openSimplexNoise from "https://cdn.skypack.dev/open-simplex-noise";
+import openSimplexNoise from "https://cdn.skypack.dev/open-simplex-noise@2.5.0";
 
 //VARIABLES
 const sizes = {
